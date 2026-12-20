@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://bitminhaosun.github.io/PAT/"><img src="https://img.shields.io/badge/Project_Page-00776E?style=flat&amp;logo=githubpages&amp;logoColor=white" alt="Project Page"></a>&nbsp;<img src="https://img.shields.io/badge/Paper-Coming_Soon-7046B8?style=flat" alt="Paper coming soon">
-  <a href="https://huggingface.co/sunminhao/Pat"><img src="https://img.shields.io/badge/Hugging_Face-Coming_Soon-FFD457?style=flat&amp;logo=huggingface&amp;logoColor=FFD457" alt="Hugging Face model weights coming soon"></a>&nbsp;<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-3275A8?style=flat" alt="MIT License"></a>
+  <a href="https://huggingface.co/sunminhao/Pat"><img src="https://img.shields.io/badge/Hugging_Face-FFD457?style=flat&amp;logo=huggingface&amp;logoColor=312B1C" alt="Hugging Face"></a>&nbsp;<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-3275A8?style=flat" alt="MIT License"></a>
 </p>
 
 ## Overview
