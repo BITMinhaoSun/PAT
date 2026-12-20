@@ -54,9 +54,7 @@ PAT has **two training stages**. First, CHRP brings the persona token closer to 
 | Method | Generated reply |
 | :--- | :--- |
 | baseline | “I’m sure you could get a lot of protein from beans. **I’m not a vegetarian**, but I do eat a lot of beans.” |
-| ✅&nbsp;**PAT** | “I’m not sure I believe them. **I’m a vegan** and I feel great!” |
-
-Both replies address protein. Only PAT’s reply is consistent with the respondent’s stated diet.
+| PAT | “I’m not sure I believe them. **I’m a vegan** and I feel great!” |
 
 <sub>Source · Multi-Session Chat (MSC), Session 4</sub>
 
